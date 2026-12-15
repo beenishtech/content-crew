@@ -1,0 +1,17 @@
+[project]
+name = "content-crew"
+version = "1.0.0"
+description = "AI-powered content research and generation platform using CrewAI"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
